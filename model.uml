@@ -368,4 +368,64 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_i2OQYezlEfGuJa8qeYkTpA" name="accommodation staff" type="_y4Co0OzSEfGuJa8qeYkTpA" association="_i2NCQOzlEfGuJa8qeYkTpA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_i2OQYuzlEfGuJa8qeYkTpA" name="- check room availability" type="_brNbMOzlEfGuJa8qeYkTpA" association="_i2NCQOzlEfGuJa8qeYkTpA"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_eqS-UOzsEfGuJa8qeYkTpA" name="Activity55" node="_5QZkIOz1EfGuJa8qeYkTpA _oBk9IOz0EfGuJa8qeYkTpA _lmjsMOz0EfGuJa8qeYkTpA _S7GSoOz0EfGuJa8qeYkTpA _QDmhEOz0EfGuJa8qeYkTpA _A9-lwOz0EfGuJa8qeYkTpA _XvzNMOzzEfGuJa8qeYkTpA _cUby0OzvEfGuJa8qeYkTpA _aceLoOzvEfGuJa8qeYkTpA _Yz1Z4OzvEfGuJa8qeYkTpA _Xb-PEOzvEfGuJa8qeYkTpA _WMIX0OzvEfGuJa8qeYkTpA _TSM9UOzvEfGuJa8qeYkTpA _zs9DUOztEfGuJa8qeYkTpA _il1pAOz7EfGUs8B4aOdACA _nKYLMOz7EfGUs8B4aOdACA _qdloYOz7EfGUs8B4aOdACA _skC-kOz7EfGUs8B4aOdACA" group="_Zim8sOz1EfGuJa8qeYkTpA _YPlOkOz1EfGuJa8qeYkTpA _XAIY4Oz1EfGuJa8qeYkTpA _VWm2UOz1EfGuJa8qeYkTpA">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_C6mOAOz1EfGuJa8qeYkTpA">
+      <body>Allocation Request
+</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_qUbUEOz1EfGuJa8qeYkTpA">
+      <body>Updated Allocation Data</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_1fKHIOz1EfGuJa8qeYkTpA">
+      <body>Confirmed Room Assignments</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_7IL9cOz7EfGUs8B4aOdACA">
+      <body>Proposed Allocation Results</body>
+    </ownedComment>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_eiY7UOzzEfGuJa8qeYkTpA" target="_Xb-PEOzvEfGuJa8qeYkTpA" source="_WMIX0OzvEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_fTluwOzzEfGuJa8qeYkTpA" target="_Yz1Z4OzvEfGuJa8qeYkTpA" source="_Xb-PEOzvEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_f97sQOzzEfGuJa8qeYkTpA" target="_aceLoOzvEfGuJa8qeYkTpA" source="_Yz1Z4OzvEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_gtp5AOzzEfGuJa8qeYkTpA" target="_cUby0OzvEfGuJa8qeYkTpA" source="_aceLoOzvEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_4FzEIOzzEfGuJa8qeYkTpA" target="_TSM9UOzvEfGuJa8qeYkTpA" source="_zs9DUOztEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qelLEOz0EfGuJa8qeYkTpA" name="yes" target="_S7GSoOz0EfGuJa8qeYkTpA" source="_A9-lwOz0EfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_sY9NEOz0EfGuJa8qeYkTpA" target="_lmjsMOz0EfGuJa8qeYkTpA" source="_S7GSoOz0EfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_wwvssOz0EfGuJa8qeYkTpA" name="no" target="_QDmhEOz0EfGuJa8qeYkTpA" source="_A9-lwOz0EfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_srB_EOz1EfGuJa8qeYkTpA" target="_oBk9IOz0EfGuJa8qeYkTpA" source="_QDmhEOz0EfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_8iUn4Oz1EfGuJa8qeYkTpA" target="_5QZkIOz1EfGuJa8qeYkTpA" source="_oBk9IOz0EfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_TyftUOz3EfGUs8B4aOdACA" target="_A9-lwOz0EfGuJa8qeYkTpA" source="_XvzNMOzzEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_GpeEwOz7EfGUs8B4aOdACA" target="_cUby0OzvEfGuJa8qeYkTpA" source="_lmjsMOz0EfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ny93AOz7EfGUs8B4aOdACA" target="_XvzNMOzzEfGuJa8qeYkTpA" source="_cUby0OzvEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_XHFtwOz7EfGUs8B4aOdACA" target="_WMIX0OzvEfGuJa8qeYkTpA" source="_TSM9UOzvEfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e6A3gOz7EfGUs8B4aOdACA" target="_oBk9IOz0EfGuJa8qeYkTpA" source="_lmjsMOz0EfGuJa8qeYkTpA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_lbiDwOz7EfGUs8B4aOdACA" target="_Xb-PEOzvEfGuJa8qeYkTpA" source="_il1pAOz7EfGUs8B4aOdACA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_ulrfIOz7EfGUs8B4aOdACA" target="_aceLoOzvEfGuJa8qeYkTpA" source="_skC-kOz7EfGUs8B4aOdACA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_vlMbYOz7EfGUs8B4aOdACA" target="_Yz1Z4OzvEfGuJa8qeYkTpA" source="_nKYLMOz7EfGUs8B4aOdACA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_wkFFgOz7EfGUs8B4aOdACA" target="_WMIX0OzvEfGuJa8qeYkTpA" source="_qdloYOz7EfGUs8B4aOdACA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_VWm2UOz1EfGuJa8qeYkTpA" name="Approved Student Applications"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_XAIY4Oz1EfGuJa8qeYkTpA" name="Available Room Data&#xA;"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_YPlOkOz1EfGuJa8qeYkTpA" name="Lifestyle Profiles&#xA;"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_Zim8sOz1EfGuJa8qeYkTpA" name="Allocation Criteria&#xA;"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_zs9DUOztEfGuJa8qeYkTpA" name="start room Allocation" outgoing="_4FzEIOzzEfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_TSM9UOzvEfGuJa8qeYkTpA" name="Start Room Allocation" incoming="_4FzEIOzzEfGuJa8qeYkTpA" outgoing="_XHFtwOz7EfGUs8B4aOdACA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_WMIX0OzvEfGuJa8qeYkTpA" name="Retrieve Approved Applications&#xA;" incoming="_XHFtwOz7EfGUs8B4aOdACA _wkFFgOz7EfGUs8B4aOdACA" outgoing="_eiY7UOzzEfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_Xb-PEOzvEfGuJa8qeYkTpA" name="Retrieve Available Room Data&#xD;&#xA;" incoming="_eiY7UOzzEfGuJa8qeYkTpA _lbiDwOz7EfGUs8B4aOdACA" outgoing="_fTluwOzzEfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_Yz1Z4OzvEfGuJa8qeYkTpA" name="Group Students by Lifestyle Compatibility&#xA;" incoming="_fTluwOzzEfGuJa8qeYkTpA _vlMbYOz7EfGUs8B4aOdACA" outgoing="_f97sQOzzEfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_aceLoOzvEfGuJa8qeYkTpA" name="Calculate Optimised Room Allocations&#xA;" incoming="_f97sQOzzEfGuJa8qeYkTpA _ulrfIOz7EfGUs8B4aOdACA" outgoing="_gtp5AOzzEfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_cUby0OzvEfGuJa8qeYkTpA" name="Generate Proposed Allocation Results&#xA;" incoming="_gtp5AOzzEfGuJa8qeYkTpA _GpeEwOz7EfGUs8B4aOdACA" outgoing="_Ny93AOz7EfGUs8B4aOdACA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_XvzNMOzzEfGuJa8qeYkTpA" name="Review Proposed Allocation Results&#xA;" incoming="_Ny93AOz7EfGUs8B4aOdACA" outgoing="_TyftUOz3EfGUs8B4aOdACA"/>
+    <node xmi:type="uml:AcceptEventAction" xmi:id="_A9-lwOz0EfGuJa8qeYkTpA" name="Are allocation results acceptable?&#xA;" incoming="_TyftUOz3EfGUs8B4aOdACA" outgoing="_qelLEOz0EfGuJa8qeYkTpA _wwvssOz0EfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_QDmhEOz0EfGuJa8qeYkTpA" name="Manually Override Room Allocations&#xA;" incoming="_wwvssOz0EfGuJa8qeYkTpA" outgoing="_srB_EOz1EfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_S7GSoOz0EfGuJa8qeYkTpA" name="Approve Final Room Allocations&#xA;" incoming="_qelLEOz0EfGuJa8qeYkTpA" outgoing="_sY9NEOz0EfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_lmjsMOz0EfGuJa8qeYkTpA" name="Validate Updated Allocations" incoming="_sY9NEOz0EfGuJa8qeYkTpA" outgoing="_GpeEwOz7EfGUs8B4aOdACA _e6A3gOz7EfGUs8B4aOdACA"/>
+    <node xmi:type="uml:BroadcastSignalAction" xmi:id="_oBk9IOz0EfGuJa8qeYkTpA" name="Save Confirmed Room Assignments" incoming="_srB_EOz1EfGuJa8qeYkTpA _e6A3gOz7EfGUs8B4aOdACA" outgoing="_8iUn4Oz1EfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:FlowFinalNode" xmi:id="_5QZkIOz1EfGuJa8qeYkTpA" name="" incoming="_8iUn4Oz1EfGuJa8qeYkTpA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_il1pAOz7EfGUs8B4aOdACA" name="" outgoing="_lbiDwOz7EfGUs8B4aOdACA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_nKYLMOz7EfGUs8B4aOdACA" name="" outgoing="_vlMbYOz7EfGUs8B4aOdACA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_qdloYOz7EfGUs8B4aOdACA" name="" outgoing="_wkFFgOz7EfGUs8B4aOdACA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_skC-kOz7EfGUs8B4aOdACA" name="" outgoing="_ulrfIOz7EfGUs8B4aOdACA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_qpe3sOztEfGuJa8qeYkTpA" name="Activity56">
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="_rsU0wOztEfGuJa8qeYkTpA" name="Activity1"/>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="_s1qbYOztEfGuJa8qeYkTpA" name="Activity2"/>
+  </packagedElement>
 </uml:Model>
