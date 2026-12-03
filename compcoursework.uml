@@ -229,7 +229,9 @@
       <packagedElement xmi:type="uml:Usage" xmi:id="_IJkfEO57EfGYZtIZ_CP3Cg" client="_Z7teQO5rEfGlr9U-DHnc6g" supplier="_dVlx4O5wEfGlr9U-DHnc6g"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_8Um5sO5uEfGlr9U-DHnc6g" name="ITenantOnboarding"/>
-    <packagedElement xmi:type="uml:Interface" xmi:id="__jt6AO5uEfGlr9U-DHnc6g" name="ITenantManagement"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="__jt6AO5uEfGlr9U-DHnc6g" name="ITenantManagement">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_Jmw4wO8eEfGYZtIZ_CP3Cg" name="getTenant" visibility="public"/>
+    </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_Di2pEO5vEfGlr9U-DHnc6g" name="IResourceProvisioning"/>
     <packagedElement xmi:type="uml:Interface" xmi:id="_Hq-8EO5vEfGlr9U-DHnc6g" name="IOperatorAuth"/>
     <packagedElement xmi:type="uml:Interface" xmi:id="_LQId0O5vEfGlr9U-DHnc6g" name="IModelManagement"/>
@@ -278,4 +280,41 @@
   <packagedElement xmi:type="uml:Usage" xmi:id="_Cco8AO58EfGYZtIZ_CP3Cg" client="__w_kMO5yEfGlr9U-DHnc6g" supplier="_utuS8ONaEfGlr9U-DHnc6g"/>
   <packagedElement xmi:type="uml:Usage" xmi:id="_HN5EgO58EfGYZtIZ_CP3Cg" client="_EWNswO58EfGYZtIZ_CP3Cg" supplier="_utuS8ONaEfGlr9U-DHnc6g"/>
   <packagedElement xmi:type="uml:Usage" xmi:id="_PeyjsO58EfGYZtIZ_CP3Cg" client="_EWNswO58EfGYZtIZ_CP3Cg" supplier="_f5uhkO57EfGYZtIZ_CP3Cg"/>
+  <packagedElement xmi:type="uml:Package" xmi:id="_rUjl4O8aEfGYZtIZ_CP3Cg" name="TenantManagementService">
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_3OCf4O8bEfGYZtIZ_CP3Cg" name="OnBoardingState">
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_-4lJsO8bEfGYZtIZ_CP3Cg" name="IN_PROGRESS"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_B7-CMO8cEfGYZtIZ_CP3Cg" name="COMPLETED"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Do2awO8cEfGYZtIZ_CP3Cg" name="FAILED"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_E9y0cO8cEfGYZtIZ_CP3Cg" name="ROLLED_BACK"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_5ze4IO8bEfGYZtIZ_CP3Cg" name="TenantStatus">
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Hrqv8O8cEfGYZtIZ_CP3Cg" name="PROVIONING"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_JWfTAO8cEfGYZtIZ_CP3Cg" name="ACTIVE"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_KpS-sO8cEfGYZtIZ_CP3Cg" name="SUSPENDED"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_L6UhsO8cEfGYZtIZ_CP3Cg" name="ARCHIVED"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_M3KkcO8cEfGYZtIZ_CP3Cg" name="PURGED"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_NyjOoO8cEfGYZtIZ_CP3Cg" name="FAILED"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_7OalEO8bEfGYZtIZ_CP3Cg" name="ResourceType">
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_O79GsO8cEfGYZtIZ_CP3Cg" name="DATABASE_SCHEMA"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_RrUP8O8cEfGYZtIZ_CP3Cg" name="CONTAINER_NAMESPACE"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_ThegUO8cEfGYZtIZ_CP3Cg" name="STORAGE_BUCKET"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_s7SoQO8cEfGYZtIZ_CP3Cg" name="TenentOnboardingController"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_v2cKwO8cEfGYZtIZ_CP3Cg" name="TenentManagementController"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_05t3YO8cEfGYZtIZ_CP3Cg" name="TenentDirectoryController"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_3UbmUO8cEfGYZtIZ_CP3Cg" name="BrandingService"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_9y0mEO8cEfGYZtIZ_CP3Cg" name="OnboardingOrchestrator"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_AJkbAO8dEfGYZtIZ_CP3Cg" name="TenantLifecycleManager"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cLUOgO8dEfGYZtIZ_CP3Cg" name="OnboardingJobRepository"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_g9XBMO8dEfGYZtIZ_CP3Cg" name="OnboardingJob"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_io2SoO8dEfGYZtIZ_CP3Cg" name="TenantRepository"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_kPwmEO8dEfGYZtIZ_CP3Cg" name="Tenant"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mlOooO8dEfGYZtIZ_CP3Cg" name="AuditLogger"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_nyyA4O8dEfGYZtIZ_CP3Cg" name="BrandingProfile"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_pZNMIO8dEfGYZtIZ_CP3Cg" name="OnboardingRequest"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_xmWMsO8dEfGYZtIZ_CP3Cg" name="Retetntion Policy"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_z5CoEO8dEfGYZtIZ_CP3Cg" name="ProvisioningClient"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_9KMDUO8dEfGYZtIZ_CP3Cg" name="ProvisionedResource"/>
+  </packagedElement>
 </uml:Model>
