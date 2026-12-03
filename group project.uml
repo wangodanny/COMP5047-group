@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_vBNPQNH5EfGIboA1ZMuSig" name="group project 5047 cw">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_vQirwNH5EfGIboA1ZMuSig">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_vOPlsNH5EfGIboA1ZMuSig" name="Activity1" group="_7grnsNH5EfGIboA1ZMuSig">
+    <group xmi:type="uml:ActivityPartition" xmi:id="_7grnsNH5EfGIboA1ZMuSig" name="ActivityPartition1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_k0v0IO1JEfGlacCE93WHOQ" name="Warden">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_wCzA8O1JEfGlacCE93WHOQ" name="Role based Authentication">
+      <include xmi:type="uml:Include" xmi:id="_34w3oO1JEfGlacCE93WHOQ" addition="_w30kcO1JEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_w30kcO1JEfGlacCE93WHOQ" name="Duty Status Toggle"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_CEpc0O1KEfGlacCE93WHOQ" name="Digital Shift Log and handover"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_DAeL4O1KEfGlacCE93WHOQ" name="Maintenance triage and dispatch">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_yJqxYO1KEfGlacCE93WHOQ" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_DFjqwO1LEfGlacCE93WHOQ" name="ExtensionPoint3"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_KATvAe1OEfGlacCE93WHOQ" name="ExtensionPoint4"/>
+      <include xmi:type="uml:Include" xmi:id="_FRz8YO1KEfGlacCE93WHOQ" addition="_D6wC0O1KEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_D6wC0O1KEfGlacCE93WHOQ" name="Proof of repair capture"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_PnxDkO1KEfGlacCE93WHOQ" name="Inventory and spare parts tracking">
+      <extend xmi:type="uml:Extend" xmi:id="_yJqKUO1KEfGlacCE93WHOQ" extendedCase="_DAeL4O1KEfGlacCE93WHOQ" extensionLocation="_yJqxYO1KEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_S8zFsO1KEfGlacCE93WHOQ" name="Emegency contractor call out">
+      <extend xmi:type="uml:Extend" xmi:id="_DFjDsO1LEfGlacCE93WHOQ" extendedCase="_DAeL4O1KEfGlacCE93WHOQ" extensionLocation="_DFjqwO1LEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_Tho4IO1KEfGlacCE93WHOQ" name="Camera based bulk parcel intake">
+      <include xmi:type="uml:Include" xmi:id="_bdllkO1LEfGlacCE93WHOQ" addition="_RAbqMO1LEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_UJHu4O1KEfGlacCE93WHOQ" name="Secure Handover Scan">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_i4KgwO1LEfGlacCE93WHOQ" name="ExtensionPoint1"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_RAbqMO1LEfGlacCE93WHOQ" name="Automated Notification Dispatch"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_eYyLYO1LEfGlacCE93WHOQ" name="overdue parcel auditing">
+      <extend xmi:type="uml:Extend" xmi:id="_i4J5sO1LEfGlacCE93WHOQ" extendedCase="_UJHu4O1KEfGlacCE93WHOQ" extensionLocation="_i4KgwO1LEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_kpmpMO1LEfGlacCE93WHOQ" name="Visitor verification and logging"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_lQm-0O1LEfGlacCE93WHOQ" name="Temporary key managment"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_mMyTMO1LEfGlacCE93WHOQ" name="Tracking Loanable Properties">
+      <extend xmi:type="uml:Extend" xmi:id="_N2QXwO1MEfGlacCE93WHOQ" extendedCase="_DcOo4O1MEfGlacCE93WHOQ" extensionLocation="_N2Q-0O1MEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_m1i8UO1LEfGlacCE93WHOQ" name="Digital inspection workflows">
+      <include xmi:type="uml:Include" xmi:id="_PN3q8O1MEfGlacCE93WHOQ" addition="_EHpkcO1MEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_DcOo4O1MEfGlacCE93WHOQ" name="overdue loan alerts">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_N2Q-0O1MEfGlacCE93WHOQ" name="ExtensionPoint1"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_EHpkcO1MEfGlacCE93WHOQ" name="offline inspection capability">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_LTXkQO1MEfGlacCE93WHOQ" name="ExtensionPoint1"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_VnZ_4O1MEfGlacCE93WHOQ" name="ExtensionPoint2"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_P3BVoO1MEfGlacCE93WHOQ" name="Ai assisted damage assesment">
+      <extend xmi:type="uml:Extend" xmi:id="_VnZY0O1MEfGlacCE93WHOQ" extendedCase="_EHpkcO1MEfGlacCE93WHOQ" extensionLocation="_VnZ_4O1MEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_Z39PEO1MEfGlacCE93WHOQ" name=" IoT Facility Alerts"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_bylvwO1MEfGlacCE93WHOQ" name="Incident and anti social behaviour logging"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_ch9XMO1MEfGlacCE93WHOQ" name=" Emergency push broadcast">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_WrkWIO1NEfGlacCE93WHOQ" name="ExtensionPoint1"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_d2BKoO1NEfGlacCE93WHOQ" name="ExtensionPoint2"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_daPDAO1MEfGlacCE93WHOQ" name="Evacuation Fire drill headcount">
+      <extend xmi:type="uml:Extend" xmi:id="_d2AjkO1NEfGlacCE93WHOQ" extendedCase="_ch9XMO1MEfGlacCE93WHOQ" extensionLocation="_d2BKoO1NEfGlacCE93WHOQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_eV2WsO1MEfGlacCE93WHOQ" name="welfare check trigger"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_47fYkO1MEfGlacCE93WHOQ" name="hall notice board managment"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_5po4AO1MEfGlacCE93WHOQ" name="warden student In App chat"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_FCip8O1NEfGlacCE93WHOQ" name="accommodation office"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_LPBaUO1NEfGlacCE93WHOQ" name="external contractor"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_Q52PIO1NEfGlacCE93WHOQ" name="IoT sensors"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_glm9YO1NEfGlacCE93WHOQ" name="warden"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_u5FDAO1NEfGlacCE93WHOQ" name="student"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_jmCBcO1NEfGlacCE93WHOQ" memberEnd="_jmEdsO1NEfGlacCE93WHOQ _jmG58O1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_jmD2oO1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_jmD2oe1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jmEdsO1NEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_jmCBcO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jmG58O1NEfGlacCE93WHOQ" name="warden student app chat" type="_5po4AO1MEfGlacCE93WHOQ" association="_jmCBcO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_mefcUO1NEfGlacCE93WHOQ" memberEnd="_megDYu1NEfGlacCE93WHOQ _megDY-1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_megDYO1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_megDYe1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_megDYu1NEfGlacCE93WHOQ" name="ıot sensors" type="_Q52PIO1NEfGlacCE93WHOQ" association="_mefcUO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_megDY-1NEfGlacCE93WHOQ" name="warden student app chat" type="_5po4AO1MEfGlacCE93WHOQ" association="_mefcUO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_oBTS4O1NEfGlacCE93WHOQ" memberEnd="_oBTS4-1NEfGlacCE93WHOQ _oBT58O1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_oBTS4e1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_oBTS4u1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_oBTS4-1NEfGlacCE93WHOQ" name="external contractor" type="_LPBaUO1NEfGlacCE93WHOQ" association="_oBTS4O1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_oBT58O1NEfGlacCE93WHOQ" name="hall notice board managment" type="_47fYkO1MEfGlacCE93WHOQ" association="_oBTS4O1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_sWJMMO1NEfGlacCE93WHOQ" memberEnd="_sWJzQu1NEfGlacCE93WHOQ _sWJzQ-1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sWJzQO1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sWJzQe1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_sWJzQu1NEfGlacCE93WHOQ" name="external contractor" type="_LPBaUO1NEfGlacCE93WHOQ" association="_sWJMMO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_sWJzQ-1NEfGlacCE93WHOQ" name="welfare check trigger" type="_eV2WsO1MEfGlacCE93WHOQ" association="_sWJMMO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_uPtV4O1NEfGlacCE93WHOQ" memberEnd="_uPt88u1NEfGlacCE93WHOQ _uPukAO1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_uPt88O1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_uPt88e1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_uPt88u1NEfGlacCE93WHOQ" name="accommodation office" type="_FCip8O1NEfGlacCE93WHOQ" association="_uPtV4O1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_uPukAO1NEfGlacCE93WHOQ" name="overdue loan alerts" type="_DcOo4O1MEfGlacCE93WHOQ" association="_uPtV4O1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_wlKxYO1NEfGlacCE93WHOQ" memberEnd="_wlLYcu1NEfGlacCE93WHOQ _wlLYc-1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_wlLYcO1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_wlLYce1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_wlLYcu1NEfGlacCE93WHOQ" name="student" type="_u5FDAO1NEfGlacCE93WHOQ" association="_wlKxYO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_wlLYc-1NEfGlacCE93WHOQ" name="overdue loan alerts" type="_DcOo4O1MEfGlacCE93WHOQ" association="_wlKxYO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_0XbiEO1NEfGlacCE93WHOQ" memberEnd="_0XbiE-1NEfGlacCE93WHOQ _0XcJIO1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_0XbiEe1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_0XbiEu1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_0XbiE-1NEfGlacCE93WHOQ" name="student" type="_u5FDAO1NEfGlacCE93WHOQ" association="_0XbiEO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_0XcJIO1NEfGlacCE93WHOQ" name="tracking loanable properties" type="_mMyTMO1LEfGlacCE93WHOQ" association="_0XbiEO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_1f3JwO1NEfGlacCE93WHOQ" memberEnd="_1f3w0e1NEfGlacCE93WHOQ _1f3w0u1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_1f3Jwe1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_1f3w0O1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_1f3w0e1NEfGlacCE93WHOQ" name="student" type="_u5FDAO1NEfGlacCE93WHOQ" association="_1f3JwO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_1f3w0u1NEfGlacCE93WHOQ" name="temporary key managment" type="_lQm-0O1LEfGlacCE93WHOQ" association="_1f3JwO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_3YFPoO1NEfGlacCE93WHOQ" memberEnd="_3YF2su1NEfGlacCE93WHOQ _3YGdwO1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3YF2sO1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_3YF2se1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_3YF2su1NEfGlacCE93WHOQ" name="student" type="_u5FDAO1NEfGlacCE93WHOQ" association="_3YFPoO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_3YGdwO1NEfGlacCE93WHOQ" name="visitor verification and logging" type="_kpmpMO1LEfGlacCE93WHOQ" association="_3YFPoO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_5f0YMO1NEfGlacCE93WHOQ" memberEnd="_5f0_Qu1NEfGlacCE93WHOQ _5f0_Q-1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_5f0_QO1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_5f0_Qe1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_5f0_Qu1NEfGlacCE93WHOQ" name="student" type="_u5FDAO1NEfGlacCE93WHOQ" association="_5f0YMO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_5f0_Q-1NEfGlacCE93WHOQ" name="secure handover scan" type="_UJHu4O1KEfGlacCE93WHOQ" association="_5f0YMO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_8hNFkO1NEfGlacCE93WHOQ" memberEnd="_8hNFk-1NEfGlacCE93WHOQ _8hNsoO1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8hNFke1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8hNFku1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8hNFk-1NEfGlacCE93WHOQ" name="accommodation office" type="_FCip8O1NEfGlacCE93WHOQ" association="_8hNFkO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8hNsoO1NEfGlacCE93WHOQ" name="emergency broadcast" type="_ch9XMO1MEfGlacCE93WHOQ" association="_8hNFkO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_-XYkEO1NEfGlacCE93WHOQ" memberEnd="_-XZLIu1NEfGlacCE93WHOQ _-XZLI-1NEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_-XZLIO1NEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_-XZLIe1NEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_-XZLIu1NEfGlacCE93WHOQ" name="ıot sensors" type="_Q52PIO1NEfGlacCE93WHOQ" association="_-XYkEO1NEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_-XZLI-1NEfGlacCE93WHOQ" name=" ıot facility alerts" type="_Z39PEO1MEfGlacCE93WHOQ" association="_-XYkEO1NEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Gazn8O1OEfGlacCE93WHOQ" memberEnd="_Ga0PAe1OEfGlacCE93WHOQ _Ga0PAu1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Gazn8e1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Ga0PAO1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Ga0PAe1OEfGlacCE93WHOQ" name="student" type="_u5FDAO1NEfGlacCE93WHOQ" association="_Gazn8O1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Ga0PAu1OEfGlacCE93WHOQ" name="automated notification dispatch" type="_RAbqMO1LEfGlacCE93WHOQ" association="_Gazn8O1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Hen1YO1OEfGlacCE93WHOQ" memberEnd="_Heoccu1OEfGlacCE93WHOQ _Heocc-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HeoccO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Heocce1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Heoccu1OEfGlacCE93WHOQ" type="_LPBaUO1NEfGlacCE93WHOQ" association="_Hen1YO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Heocc-1OEfGlacCE93WHOQ" name="emegency contractor " type="_S8zFsO1KEfGlacCE93WHOQ" association="_Hen1YO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Vv47kO1OEfGlacCE93WHOQ" memberEnd="_Vv5iou1OEfGlacCE93WHOQ _Vv5io-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Vv5ioO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Vv5ioe1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Vv5iou1OEfGlacCE93WHOQ" name="fire drill headcount" type="_daPDAO1MEfGlacCE93WHOQ" association="_Vv47kO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Vv5io-1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_Vv47kO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Y6xjMO1OEfGlacCE93WHOQ" memberEnd="_Y6yKQu1OEfGlacCE93WHOQ _Y6yKQ-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Y6yKQO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Y6yKQe1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Y6yKQu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_Y6xjMO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Y6yKQ-1OEfGlacCE93WHOQ" name="hall notice board managment" type="_47fYkO1MEfGlacCE93WHOQ" association="_Y6xjMO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_af2qoO1OEfGlacCE93WHOQ" memberEnd="_af34wu1OEfGlacCE93WHOQ _af34w-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_af34wO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_af34we1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_af34wu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_af2qoO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_af34w-1OEfGlacCE93WHOQ" name="emergency broadcast" type="_ch9XMO1MEfGlacCE93WHOQ" association="_af2qoO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_bE8UsO1OEfGlacCE93WHOQ" memberEnd="_bE87wu1OEfGlacCE93WHOQ _bE9i0O1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_bE87wO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_bE87we1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bE87wu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_bE8UsO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bE9i0O1OEfGlacCE93WHOQ" name="ıncident and behaviour logging" type="_bylvwO1MEfGlacCE93WHOQ" association="_bE8UsO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_cQh-EO1OEfGlacCE93WHOQ" memberEnd="_cQilIu1OEfGlacCE93WHOQ _cQilI-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cQilIO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cQilIe1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_cQilIu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_cQh-EO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_cQilI-1OEfGlacCE93WHOQ" name=" ıot facility alerts" type="_Z39PEO1MEfGlacCE93WHOQ" association="_cQh-EO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_eBlE8O1OEfGlacCE93WHOQ" memberEnd="_eBlsAu1OEfGlacCE93WHOQ _eBlsA-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_eBlsAO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_eBlsAe1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_eBlsAu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_eBlE8O1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_eBlsA-1OEfGlacCE93WHOQ" name="ai assisted damage assesment" type="_P3BVoO1MEfGlacCE93WHOQ" association="_eBlE8O1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_emTioO1OEfGlacCE93WHOQ" memberEnd="_emUJsO1OEfGlacCE93WHOQ _emUJse1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_emTioe1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_emTiou1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_emUJsO1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_emTioO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_emUJse1OEfGlacCE93WHOQ" name="digital inspection workflows" type="_m1i8UO1LEfGlacCE93WHOQ" association="_emTioO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_fOwCsO1OEfGlacCE93WHOQ" memberEnd="_fOwCs-1OEfGlacCE93WHOQ _fOwpwO1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_fOwCse1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_fOwCsu1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_fOwCs-1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_fOwCsO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_fOwpwO1OEfGlacCE93WHOQ" name="tracking loanable properties" type="_mMyTMO1LEfGlacCE93WHOQ" association="_fOwCsO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_futVIO1OEfGlacCE93WHOQ" memberEnd="_fut8Mu1OEfGlacCE93WHOQ _fut8M-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_fut8MO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_fut8Me1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_fut8Mu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_futVIO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_fut8M-1OEfGlacCE93WHOQ" name="temporary key managment" type="_lQm-0O1LEfGlacCE93WHOQ" association="_futVIO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_gOlvEO1OEfGlacCE93WHOQ" memberEnd="_gOmWIu1OEfGlacCE93WHOQ _gOmWI-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_gOmWIO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_gOmWIe1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_gOmWIu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_gOlvEO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_gOmWI-1OEfGlacCE93WHOQ" name="visitor verification and logging" type="_kpmpMO1LEfGlacCE93WHOQ" association="_gOlvEO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_hD7boO1OEfGlacCE93WHOQ" memberEnd="_hD8Csu1OEfGlacCE93WHOQ _hD8Cs-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_hD8CsO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_hD8Cse1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_hD8Csu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_hD7boO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_hD8Cs-1OEfGlacCE93WHOQ" name="overdue parcel auduting" type="_eYyLYO1LEfGlacCE93WHOQ" association="_hD7boO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_hmO3cO1OEfGlacCE93WHOQ" memberEnd="_hmPegO1OEfGlacCE93WHOQ _hmPege1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_hmO3ce1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_hmO3cu1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_hmPegO1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_hmO3cO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_hmPege1OEfGlacCE93WHOQ" name="secure handover scan" type="_UJHu4O1KEfGlacCE93WHOQ" association="_hmO3cO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_iiNXgO1OEfGlacCE93WHOQ" memberEnd="_iiN-ku1OEfGlacCE93WHOQ _iiN-k-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iiN-kO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iiN-ke1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_iiN-ku1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_iiNXgO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_iiN-k-1OEfGlacCE93WHOQ" name="camera based parcel intake" type="_Tho4IO1KEfGlacCE93WHOQ" association="_iiNXgO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_jBc4QO1OEfGlacCE93WHOQ" memberEnd="_jBdfUu1OEfGlacCE93WHOQ _jBdfU-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_jBdfUO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_jBdfUe1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jBdfUu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_jBc4QO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jBdfU-1OEfGlacCE93WHOQ" name="emegency contractor " type="_S8zFsO1KEfGlacCE93WHOQ" association="_jBc4QO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_jdDPIO1OEfGlacCE93WHOQ" memberEnd="_jdD2Mu1OEfGlacCE93WHOQ _jdD2M-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_jdD2MO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_jdD2Me1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jdD2Mu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_jdDPIO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jdD2M-1OEfGlacCE93WHOQ" name="ınventory and spare parts tracking" type="_PnxDkO1KEfGlacCE93WHOQ" association="_jdDPIO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_kFGtoO1OEfGlacCE93WHOQ" memberEnd="_kFHUsu1OEfGlacCE93WHOQ _kFHUs-1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kFHUsO1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_kFHUse1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kFHUsu1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_kFGtoO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kFHUs-1OEfGlacCE93WHOQ" name="maintanenance triage" type="_DAeL4O1KEfGlacCE93WHOQ" association="_kFGtoO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_lIUeIO1OEfGlacCE93WHOQ" memberEnd="_lIUeI-1OEfGlacCE93WHOQ _lIUeJO1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_lIUeIe1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_lIUeIu1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_lIUeI-1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_lIUeIO1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_lIUeJO1OEfGlacCE93WHOQ" name="role authentication" type="_wCzA8O1JEfGlacCE93WHOQ" association="_lIUeIO1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_l4Mb4O1OEfGlacCE93WHOQ" memberEnd="_l4NC8e1OEfGlacCE93WHOQ _l4NC8u1OEfGlacCE93WHOQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_l4Mb4e1OEfGlacCE93WHOQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_l4NC8O1OEfGlacCE93WHOQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_l4NC8e1OEfGlacCE93WHOQ" name="warden" type="_glm9YO1NEfGlacCE93WHOQ" association="_l4Mb4O1OEfGlacCE93WHOQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_l4NC8u1OEfGlacCE93WHOQ" name="digital shift log" type="_CEpc0O1KEfGlacCE93WHOQ" association="_l4Mb4O1OEfGlacCE93WHOQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_HSbUAO1wEfGYKPacMsjIKg" name="Student Subsystem">
+    <packagedElement xmi:type="uml:Usage" xmi:id="_g7bugO1wEfGYKPacMsjIKg" client="_HSbUAO1wEfGYKPacMsjIKg" supplier="_XeaFUO1uEfGYKPacMsjIKg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Model" xmi:id="_88o6AO1xEfGhGY9NuDRi0A" name="Model44">
+    <packagedElement xmi:type="uml:Component" xmi:id="_74q_wO1qEfGYKPacMsjIKg" name="Warden Mobile App">
+      <packagedElement xmi:type="uml:Component" xmi:id="_G1jkEO1rEfGYKPacMsjIKg" name="Warden GUI">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_-m8ucO1rEfGYKPacMsjIKg" name=" login and register" client="_G1jkEO1rEfGYKPacMsjIKg" supplier="_TVSbMO1rEfGYKPacMsjIKg"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_D3n94O1sEfGYKPacMsjIKg" name="Maintenance" client="_G1jkEO1rEfGYKPacMsjIKg" supplier="_ZbSJEO1rEfGYKPacMsjIKg"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_iKT5QO1sEfGYKPacMsjIKg" name="parcels" client="_G1jkEO1rEfGYKPacMsjIKg" supplier="_cgzvkO1rEfGYKPacMsjIKg"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_nlyDcO1sEfGYKPacMsjIKg" name="visitors and loans" client="_G1jkEO1rEfGYKPacMsjIKg" supplier="_dK3ZMO1rEfGYKPacMsjIKg"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_kepd8O1tEfGYKPacMsjIKg" name="inspections" client="_G1jkEO1rEfGYKPacMsjIKg" supplier="_dejKMO1rEfGYKPacMsjIKg"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_pI3xYO1tEfGYKPacMsjIKg" name="Security and emergency" client="_G1jkEO1rEfGYKPacMsjIKg" supplier="_dwB7wO1rEfGYKPacMsjIKg"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_w9BDIO1tEfGYKPacMsjIKg" name="chat and notices" client="_G1jkEO1rEfGYKPacMsjIKg" supplier="_eCI_cO1rEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_TVSbMO1rEfGYKPacMsjIKg" name="Shift and auth">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_x6KLYO1uEfGYKPacMsjIKg" client="_TVSbMO1rEfGYKPacMsjIKg" supplier="_Mq44YO1uEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_ZbSJEO1rEfGYKPacMsjIKg" name="Maintenance client">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_xayu0O1uEfGYKPacMsjIKg" client="_ZbSJEO1rEfGYKPacMsjIKg" supplier="_QpHBcO1uEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_cgzvkO1rEfGYKPacMsjIKg" name="Parcel scanner">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_wy3zMO1uEfGYKPacMsjIKg" client="_cgzvkO1rEfGYKPacMsjIKg" supplier="_RQRvIO1uEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_dK3ZMO1rEfGYKPacMsjIKg" name="Visitor and asset">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_wNnKAO1uEfGYKPacMsjIKg" client="_dK3ZMO1rEfGYKPacMsjIKg" supplier="_RwA_IO1uEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_dejKMO1rEfGYKPacMsjIKg" name="Inspection client">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_vdUVgO1uEfGYKPacMsjIKg" client="_dejKMO1rEfGYKPacMsjIKg" supplier="_SDvzcO1uEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_dwB7wO1rEfGYKPacMsjIKg" name="Security alert">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_u4Tj8O1uEfGYKPacMsjIKg" client="_dwB7wO1rEfGYKPacMsjIKg" supplier="_XIHsQO1uEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_eCI_cO1rEfGYKPacMsjIKg" name="communication">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_b5VjEO1vEfGYKPacMsjIKg" client="_eCI_cO1rEfGYKPacMsjIKg" supplier="_TsZW0O1vEfGYKPacMsjIKg"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_5rwqAO1vEfGYKPacMsjIKg" client="_eCI_cO1rEfGYKPacMsjIKg" supplier="_XeaFUO1uEfGYKPacMsjIKg"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_EqxnMO1uEfGYKPacMsjIKg" name="Warden Subsystem">
+      <packagedElement xmi:type="uml:Component" xmi:id="_Mq44YO1uEfGYKPacMsjIKg" name="Authentication and shift"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_QpHBcO1uEfGYKPacMsjIKg" name="Maintenance">
+        <packagedElement xmi:type="uml:Dependency" xmi:id="_RbqN0O1wEfGYKPacMsjIKg" client="_QpHBcO1uEfGYKPacMsjIKg" supplier="_Dm75sO1wEfGYKPacMsjIKg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_RQRvIO1uEfGYKPacMsjIKg" name="Parcel"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_RwA_IO1uEfGYKPacMsjIKg" name="Visitor and asset"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_SDvzcO1uEfGYKPacMsjIKg" name="Inspection and safety"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_XIHsQO1uEfGYKPacMsjIKg" name="Security and emergency"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_XeaFUO1uEfGYKPacMsjIKg" name="Communication"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_OVEQUO1wEfGYKPacMsjIKg" client="_EqxnMO1uEfGYKPacMsjIKg" supplier="_DMYrsO1wEfGYKPacMsjIKg"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_KQ-d4O1yEfGhGY9NuDRi0A" client="_EqxnMO1uEfGYKPacMsjIKg" supplier="_Dm75sO1wEfGYKPacMsjIKg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_po9NYO1yEfGhGY9NuDRi0A" client="_EqxnMO1uEfGYKPacMsjIKg" supplier="_bk0kQO1yEfGhGY9NuDRi0A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_DMYrsO1wEfGYKPacMsjIKg" name="University"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_Dm75sO1wEfGYKPacMsjIKg" name="Accommodation Office"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_D-lksO1wEfGYKPacMsjIKg" name="Al ML Services">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_ZA2dkO1wEfGYKPacMsjIKg" client="_D-lksO1wEfGYKPacMsjIKg" supplier="_RQRvIO1uEfGYKPacMsjIKg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_P8kuwO1yEfGhGY9NuDRi0A" client="_D-lksO1wEfGYKPacMsjIKg" supplier="_EqxnMO1uEfGYKPacMsjIKg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_EbC3MO1wEfGYKPacMsjIKg" name="IoT platform">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_bsjO0O1wEfGYKPacMsjIKg" client="_EbC3MO1wEfGYKPacMsjIKg" supplier="_SDvzcO1uEfGYKPacMsjIKg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_nBPkQO1yEfGhGY9NuDRi0A" client="_EbC3MO1wEfGYKPacMsjIKg" supplier="_EqxnMO1uEfGYKPacMsjIKg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_TsZW0O1vEfGYKPacMsjIKg" name="Barcode RFID and lock hardware"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_bk0kQO1yEfGhGY9NuDRi0A" name="Student subsystem"/>
+  </packagedElement>
+</uml:Model>
