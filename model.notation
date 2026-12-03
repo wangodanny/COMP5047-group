@@ -3871,7 +3871,7 @@
           </children>
           <children xmi:type="notation:Shape" xmi:id="_S8hKYO8iEfG07-M-2te2TA" type="ActionExecutionSpecification_Shape">
             <element xmi:type="uml:ActionExecutionSpecification" href="model.uml#_S8acsO8iEfG07-M-2te2TA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S8hKYe8iEfG07-M-2te2TA" x="80" y="744" width="20" height="180"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S8hKYe8iEfG07-M-2te2TA" x="80" y="744" width="20" height="220"/>
           </children>
           <element xmi:type="uml:Lifeline" href="model.uml#_-e-PgO8eEfG07-M-2te2TA"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-fBS0e8eEfG07-M-2te2TA" x="214" y="10" width="181" height="979"/>
