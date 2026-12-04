@@ -256,38 +256,38 @@
       <nestedClassifier xmi:type="uml:Interface" xmi:id="_k_uOkOd2EfGU1-_GF4Uuuw" name="Check Authentication"/>
       <nestedClassifier xmi:type="uml:Interface" xmi:id="_tp-PkOg_EfGFapWLvVSyqw" name="Setup Direct Debit"/>
       <nestedClassifier xmi:type="uml:Interface" xmi:id="_49UMEOg_EfGFapWLvVSyqw" name="Setup Direct Debit"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_6pGj4OdMEfGU1-_GF4Uuuw" name="SSO Authentication Manager">
+      <packagedElement xmi:type="uml:Component" xmi:id="_6pGj4OdMEfGU1-_GF4Uuuw" name="SSO Authentication Manager Service">
         <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wGHJoOd1EfGU1-_GF4Uuuw" client="_6pGj4OdMEfGU1-_GF4Uuuw" supplier="_wF35EOd1EfGU1-_GF4Uuuw" contract="_wF35EOd1EfGU1-_GF4Uuuw"/>
         <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_k_8RAOd2EfGU1-_GF4Uuuw" client="_6pGj4OdMEfGU1-_GF4Uuuw" supplier="_k_uOkOd2EfGU1-_GF4Uuuw" contract="_k_uOkOd2EfGU1-_GF4Uuuw"/>
       </packagedElement>
-      <packagedElement xmi:type="uml:Component" xmi:id="_PHGc0OdzEfGU1-_GF4Uuuw" name="User Data Manager">
+      <packagedElement xmi:type="uml:Component" xmi:id="_PHGc0OdzEfGU1-_GF4Uuuw" name="User Data Manager Service">
         <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_7tsbUOd2EfGU1-_GF4Uuuw" client="_PHGc0OdzEfGU1-_GF4Uuuw" supplier="_k_uOkOd2EfGU1-_GF4Uuuw" contract="_k_uOkOd2EfGU1-_GF4Uuuw"/>
         <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_qJt4IOd_EfGEXqwfBBJUCw" client="_PHGc0OdzEfGU1-_GF4Uuuw" supplier="_qJYg8Od_EfGEXqwfBBJUCw" contract="_qJYg8Od_EfGEXqwfBBJUCw"/>
       </packagedElement>
-      <packagedElement xmi:type="uml:Component" xmi:id="_quNtUOd0EfGU1-_GF4Uuuw" name="Parcel Collection Manager">
+      <packagedElement xmi:type="uml:Component" xmi:id="_quNtUOd0EfGU1-_GF4Uuuw" name="Parcel Collection Manager Service">
         <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_KtF_kOeHEfGEXqwfBBJUCw" client="_quNtUOd0EfGU1-_GF4Uuuw" supplier="_KsuMIOeHEfGEXqwfBBJUCw" contract="_KsuMIOeHEfGEXqwfBBJUCw"/>
         <packagedElement xmi:type="uml:Usage" xmi:id="_vtulIOhBEfGFapWLvVSyqw" client="_quNtUOd0EfGU1-_GF4Uuuw" supplier="_vtQrEOhBEfGFapWLvVSyqw"/>
       </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_QbYSgOdPEfGU1-_GF4Uuuw" name="Authentication"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_ibKugOdzEfGU1-_GF4Uuuw" name="Room Allocation Manager">
+    <packagedElement xmi:type="uml:Component" xmi:id="_ibKugOdzEfGU1-_GF4Uuuw" name="Room Allocation Manager Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_d6uO4OeDEfGEXqwfBBJUCw" client="_ibKugOdzEfGU1-_GF4Uuuw" supplier="_d6ciEOeDEfGEXqwfBBJUCw" contract="_d6ciEOeDEfGEXqwfBBJUCw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_o_sLcOdzEfGU1-_GF4Uuuw" name="Visitor Manager">
+    <packagedElement xmi:type="uml:Component" xmi:id="_o_sLcOdzEfGU1-_GF4Uuuw" name="Visitor Manager Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tbyosOeGEfGEXqwfBBJUCw" client="_o_sLcOdzEfGU1-_GF4Uuuw" supplier="_tbcqcOeGEfGEXqwfBBJUCw" contract="_tbcqcOeGEfGEXqwfBBJUCw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_o_sygOdzEfGU1-_GF4Uuuw" name="Facility Booking Manager">
+    <packagedElement xmi:type="uml:Component" xmi:id="_o_sygOdzEfGU1-_GF4Uuuw" name="Facility Booking Manager Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_gD0iAOeGEfGEXqwfBBJUCw" client="_o_sygOdzEfGU1-_GF4Uuuw" supplier="_gDgY8OeGEfGEXqwfBBJUCw" contract="_gDgY8OeGEfGEXqwfBBJUCw"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_1cTG8OhAEfGFapWLvVSyqw" client="_o_sygOdzEfGU1-_GF4Uuuw" supplier="_1b43QOhAEfGFapWLvVSyqw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_o_tZkOdzEfGU1-_GF4Uuuw" name="Digital Key Manager">
+    <packagedElement xmi:type="uml:Component" xmi:id="_o_tZkOdzEfGU1-_GF4Uuuw" name="Digital Key Manager Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_9s4RkOeGEfGEXqwfBBJUCw" client="_o_tZkOdzEfGU1-_GF4Uuuw" supplier="_9skvkOeGEfGEXqwfBBJUCw" contract="_9skvkOeGEfGEXqwfBBJUCw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_o_tZkedzEfGU1-_GF4Uuuw" name="Maintainence Manager">
+    <packagedElement xmi:type="uml:Component" xmi:id="_o_tZkedzEfGU1-_GF4Uuuw" name="Maintainence Manager Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_IiJc4OeFEfGEXqwfBBJUCw" client="_o_tZkedzEfGU1-_GF4Uuuw" supplier="_Ih3JAOeFEfGEXqwfBBJUCw" contract="_Ih3JAOeFEfGEXqwfBBJUCw"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_e-8JEOhAEfGFapWLvVSyqw" client="_o_tZkedzEfGU1-_GF4Uuuw" supplier="_e-e2EOhAEfGFapWLvVSyqw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_o_tZkudzEfGU1-_GF4Uuuw" name="Contract Manager">
+    <packagedElement xmi:type="uml:Component" xmi:id="_o_tZkudzEfGU1-_GF4Uuuw" name="Contract Manager Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Ic88MOd3EfGU1-_GF4Uuuw" client="_o_tZkudzEfGU1-_GF4Uuuw" supplier="_k_uOkOd2EfGU1-_GF4Uuuw" contract="_k_uOkOd2EfGU1-_GF4Uuuw"/>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_EjyJ4OeFEfGEXqwfBBJUCw" client="_o_tZkudzEfGU1-_GF4Uuuw" supplier="_Ejf2AOeFEfGEXqwfBBJUCw" contract="_Ejf2AOeFEfGEXqwfBBJUCw"/>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tqZGUOg_EfGFapWLvVSyqw" client="_o_tZkudzEfGU1-_GF4Uuuw" supplier="_tp-PkOg_EfGFapWLvVSyqw" contract="_tp-PkOg_EfGFapWLvVSyqw"/>
@@ -309,7 +309,7 @@
     <packagedElement xmi:type="uml:Component" xmi:id="_-a56YOd0EfGU1-_GF4Uuuw" name="Facility Management Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_64EMEOhAEfGFapWLvVSyqw" client="_-a56YOd0EfGU1-_GF4Uuuw" supplier="_63rxkOhAEfGFapWLvVSyqw" contract="_63rxkOhAEfGFapWLvVSyqw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_jXCO8Od1EfGU1-_GF4Uuuw" name="Room Tour Manager">
+    <packagedElement xmi:type="uml:Component" xmi:id="_jXCO8Od1EfGU1-_GF4Uuuw" name="Room Tour Manager Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_q7nZsOeAEfGEXqwfBBJUCw" client="_jXCO8Od1EfGU1-_GF4Uuuw" supplier="_q7WT8OeAEfGEXqwfBBJUCw" contract="_q7WT8OeAEfGEXqwfBBJUCw"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_wF35EOd1EfGU1-_GF4Uuuw" name="Authentication"/>
@@ -351,6 +351,137 @@
     <packagedElement xmi:type="uml:Dependency" xmi:id="_aTJ1wOhIEfGFapWLvVSyqw" client="_e-8JEOhAEfGFapWLvVSyqw" supplier="_y0-fYOhAEfGFapWLvVSyqw"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_dHSKQOhIEfGFapWLvVSyqw" client="_1cTG8OhAEfGFapWLvVSyqw" supplier="_63rxkOhAEfGFapWLvVSyqw"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_QRZAcOhJEfGFapWLvVSyqw" client="_vtulIOhBEfGFapWLvVSyqw" supplier="_0OUbcOhBEfGFapWLvVSyqw"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_HR9awO-xEfGomvU6wHzRFg" name="Parcel Manager Service">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_riRbEe_FEfGomvU6wHzRFg" name="parcel database" type="_X1KHUO-xEfGomvU6wHzRFg" association="_riO-0O_FEfGomvU6wHzRFg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_riSCIO_FEfGomvU6wHzRFg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_riSCIe_FEfGomvU6wHzRFg" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_X1KHUO-xEfGomvU6wHzRFg" name="Parcel Database">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_DvmzsO_EEfGomvU6wHzRFg" name="parcel" type="_1GBR8O-0EfGomvU6wHzRFg" aggregation="composite" association="_DvgtEO_EEfGomvU6wHzRFg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KHb4cO_EEfGomvU6wHzRFg" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KHb4ce_EEfGomvU6wHzRFg" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6icEEe_EEfGomvU6wHzRFg" name="qr code service" type="_c9pfkO-7EfGomvU6wHzRFg" association="_6iOosO_EEfGomvU6wHzRFg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6idSMO_EEfGomvU6wHzRFg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6idSMe_EEfGomvU6wHzRFg" value="1"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_s7-wEO-xEfGomvU6wHzRFg" name="addParcel">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_ue4hsO-7EfGomvU6wHzRFg" name="ParcelName">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_2ciUwO-7EfGomvU6wHzRFg" name="StudentID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_62Yp4O-7EfGomvU6wHzRFg" name="SenderName">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_L_ff4O-8EfGomvU6wHzRFg" name="Parameter2">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_dA-D4O-8EfGomvU6wHzRFg" name="SenderAddress">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_xWYM4O-zEfGomvU6wHzRFg" name="removeParcel">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_ieHCAO-8EfGomvU6wHzRFg" name="ParcelID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_yozeEO-zEfGomvU6wHzRFg" name="getPackageList"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_2jubgO-zEfGomvU6wHzRFg" name="getStudentPackages">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_sBomsO-8EfGomvU6wHzRFg" name="StudentID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_8s9DkO-zEfGomvU6wHzRFg" name="Student">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="__Q_toO-zEfGomvU6wHzRFg" name="StudentID">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Rw1GAO-0EfGomvU6wHzRFg" name="FirstName">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WTxFsO-0EfGomvU6wHzRFg" name="isEnrolled">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gy7MMO-0EfGomvU6wHzRFg" name="parcels">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dH68QO_DEfGomvU6wHzRFg" name="parcel" type="_1GBR8O-0EfGomvU6wHzRFg" association="_dHzngO_DEfGomvU6wHzRFg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_suqAkO_DEfGomvU6wHzRFg" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_surOsO_DEfGomvU6wHzRFg" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1GBR8O-0EfGomvU6wHzRFg" name="Parcel">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_5RFkMO-0EfGomvU6wHzRFg" name="ParcelID">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_-M598O-0EfGomvU6wHzRFg" name="ParcelName">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_FMyhMO-1EfGomvU6wHzRFg" name="isCollected">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_KXN-sO-1EfGomvU6wHzRFg" name="isDelivered">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_UYSbAO-1EfGomvU6wHzRFg" name="studentID">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ZHWyMO-1EfGomvU6wHzRFg" name="senderName">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_e456EO-1EfGomvU6wHzRFg" name="senderAddress">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_27jQMO-0EfGomvU6wHzRFg" name="setParcel"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_Tp8fkO-7EfGomvU6wHzRFg" name="Push Notification Service">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_TC4YMO--EfGomvU6wHzRFg" name="NotifyStudent">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Umxz4O--EfGomvU6wHzRFg" name="StudentID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Xr05QO--EfGomvU6wHzRFg" name="parcelID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_ahGdQO--EfGomvU6wHzRFg" name="ParcelName">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_c9pfkO-7EfGomvU6wHzRFg" name="QR Code Service">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_MsTwUO_BEfGomvU6wHzRFg" name="generateQRCode">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_ThZ_4O_BEfGomvU6wHzRFg" name="ParcelID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_iX1MIO_CEfGomvU6wHzRFg" client="_HR9awO-xEfGomvU6wHzRFg" supplier="_Tp8fkO-7EfGomvU6wHzRFg"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_dHzngO_DEfGomvU6wHzRFg" memberEnd="_dH68QO_DEfGomvU6wHzRFg _dH8KYu_DEfGomvU6wHzRFg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_dH6VMO_DEfGomvU6wHzRFg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_dH6VMe_DEfGomvU6wHzRFg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_dH8KYu_DEfGomvU6wHzRFg" name="student" type="_8s9DkO-zEfGomvU6wHzRFg" association="_dHzngO_DEfGomvU6wHzRFg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_DvgtEO_EEfGomvU6wHzRFg" memberEnd="_DvmzsO_EEfGomvU6wHzRFg _Dvnawu_EEfGomvU6wHzRFg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_DvmMoO_EEfGomvU6wHzRFg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DvmMoe_EEfGomvU6wHzRFg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_Dvnawu_EEfGomvU6wHzRFg" name="parcel database" type="_X1KHUO-xEfGomvU6wHzRFg" association="_DvgtEO_EEfGomvU6wHzRFg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_6iOosO_EEfGomvU6wHzRFg" memberEnd="_6icEEe_EEfGomvU6wHzRFg _6idSMu_EEfGomvU6wHzRFg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_6ibdAO_EEfGomvU6wHzRFg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_6icEEO_EEfGomvU6wHzRFg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_6idSMu_EEfGomvU6wHzRFg" name="parcel database" type="_X1KHUO-xEfGomvU6wHzRFg" association="_6iOosO_EEfGomvU6wHzRFg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_riO-0O_FEfGomvU6wHzRFg" memberEnd="_riRbEe_FEfGomvU6wHzRFg _riSCIu_FEfGomvU6wHzRFg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_riQ0AO_FEfGomvU6wHzRFg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_riRbEO_FEfGomvU6wHzRFg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_riSCIu_FEfGomvU6wHzRFg" name="parcel manager service" type="_HR9awO-xEfGomvU6wHzRFg" association="_riO-0O_FEfGomvU6wHzRFg"/>
+    </packagedElement>
     <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_-8lW0OdCEfGruP9K3kFo-w">
       <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_-8poQOdCEfGruP9K3kFo-w" source="http://www.eclipse.org/uml2/2.0.0/UML">
         <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard#/"/>
