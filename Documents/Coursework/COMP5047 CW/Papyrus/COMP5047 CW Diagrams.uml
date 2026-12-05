@@ -394,6 +394,11 @@
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
         </ownedParameter>
       </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_8aTzsPDMEfGBxafrhKG96w" name="pickupParcel">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_ENPkgPDNEfGBxafrhKG96w" name="parcelID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
     </packagedElement>
     <packagedElement xmi:type="uml:Class" xmi:id="_8s9DkO-zEfGomvU6wHzRFg" name="Student">
       <ownedAttribute xmi:type="uml:Property" xmi:id="__Q_toO-zEfGomvU6wHzRFg" name="StudentID">
@@ -481,6 +486,79 @@
         <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_riRbEO_FEfGomvU6wHzRFg" key="nature" value="UML_Nature"/>
       </eAnnotations>
       <ownedEnd xmi:type="uml:Property" xmi:id="_riSCIu_FEfGomvU6wHzRFg" name="parcel manager service" type="_HR9awO-xEfGomvU6wHzRFg" association="_riO-0O_FEfGomvU6wHzRFg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_zgfj8O_HEfGomvU6wHzRFg" name="Parcel Manager Internal Behaviour">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_fqxdMPC4EfGBxafrhKG96w" name="" type="_zgfj8O_HEfGomvU6wHzRFg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_h7FUAO_pEfGomvU6wHzRFg" name="Pickup Parcel" coveredBy="_deEdoPDPEfGBxafrhKG96w _dd-XAPDPEfGBxafrhKG96w _LsJJkPDOEfGBxafrhKG96w _iIoIQPDPEfGBxafrhKG96w _L8RlYPDQEfGBxafrhKG96w _ehZtcPDQEfGBxafrhKG96w _VEEXsPDNEfGBxafrhKG96w _Hrqr0PDQEfGBxafrhKG96w"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_nukOMO_sEfGomvU6wHzRFg" name="Notify User" coveredBy="_JmTV4PC3EfGBxafrhKG96w _JmYOYPC3EfGBxafrhKG96w _CyTloPDPEfGBxafrhKG96w _CyOGEPDPEfGBxafrhKG96w _EnPG8PDPEfGBxafrhKG96w _iImTEPDPEfGBxafrhKG96w _CyWB4PDPEfGBxafrhKG96w _tImkMPDMEfGBxafrhKG96w"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_6Ao3YO_sEfGomvU6wHzRFg" name="Parcel Manager Service" coveredBy="_7TmfwPDLEfGBxafrhKG96w _BsAowPDLEfGBxafrhKG96w _ilOhgPDLEfGBxafrhKG96w _ZyfrIPDMEfGBxafrhKG96w _LsKXsPDOEfGBxafrhKG96w _7QcWsPDOEfGBxafrhKG96w _-64BEPDOEfGBxafrhKG96w _EnNRwPDPEfGBxafrhKG96w _QT8wQPDQEfGBxafrhKG96w _L8UBoPDQEfGBxafrhKG96w _XJ9l0PDQEfGBxafrhKG96w _ehU08PDQEfGBxafrhKG96w _Oo9AUPDLEfGBxafrhKG96w _HrYX8PDQEfGBxafrhKG96w"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_AFZ2MO_tEfGomvU6wHzRFg" name="Parcel Database" coveredBy="_BsBP0PDLEfGBxafrhKG96w _ilNTYPDLEfGBxafrhKG96w _7Qdk0PDOEfGBxafrhKG96w _-61k0PDOEfGBxafrhKG96w _QT_MgPDQEfGBxafrhKG96w _XJ4tUPDQEfGBxafrhKG96w"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_fqw2IPC4EfGBxafrhKG96w" name="" represents="_fqxdMPC4EfGBxafrhKG96w"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_riIZ0PDFEfGBxafrhKG96w" name="Recieve New Parcel " coveredBy="_D6U1EPC4EfGBxafrhKG96w _3dOEEPDLEfGBxafrhKG96w _3dLAwPDLEfGBxafrhKG96w _7Tl4sPDLEfGBxafrhKG96w _Zyg5QPDMEfGBxafrhKG96w _3dPSMPDLEfGBxafrhKG96w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_D6U1EPC4EfGBxafrhKG96w" name="Message6ReceiveEvent" covered="_riIZ0PDFEfGBxafrhKG96w" message="_D6MSMPC4EfGBxafrhKG96w"/>
+      <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_Oo9AUPDLEfGBxafrhKG96w" name="BehaviorExecutionSpecification12" covered="_6Ao3YO_sEfGomvU6wHzRFg" finish="_HrYX8PDQEfGBxafrhKG96w" start="_D6U1EPC4EfGBxafrhKG96w"/>
+      <fragment xmi:type="uml:CombinedFragment" xmi:id="_JmTV4PC3EfGBxafrhKG96w" name="Pickup" covered="_nukOMO_sEfGomvU6wHzRFg" interactionOperator="alt">
+        <operand xmi:type="uml:InteractionOperand" xmi:id="_JmYOYPC3EfGBxafrhKG96w" name="Recieve new parcel" covered="_nukOMO_sEfGomvU6wHzRFg">
+          <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_3dOEEPDLEfGBxafrhKG96w" name="ActionExecutionSpecification14Start" covered="_riIZ0PDFEfGBxafrhKG96w" execution="_3dLAwPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_3dLAwPDLEfGBxafrhKG96w" name="ActionExecutionSpecification14" covered="_riIZ0PDFEfGBxafrhKG96w" finish="_3dPSMPDLEfGBxafrhKG96w" start="_3dOEEPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7Tl4sPDLEfGBxafrhKG96w" name="Message14SendEvent" covered="_riIZ0PDFEfGBxafrhKG96w" message="_7Ti1YPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7TmfwPDLEfGBxafrhKG96w" name="Message14ReceiveEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_7Ti1YPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BsAowPDLEfGBxafrhKG96w" name="Message11SendEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_Br_aoPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BsBP0PDLEfGBxafrhKG96w" name="Message11ReceiveEvent" covered="_AFZ2MO_tEfGomvU6wHzRFg" message="_Br_aoPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ilNTYPDLEfGBxafrhKG96w" name="Message13SendEvent" covered="_AFZ2MO_tEfGomvU6wHzRFg" message="_ilKQEPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ilOhgPDLEfGBxafrhKG96w" name="Message13ReceiveEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_ilKQEPDLEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZyfrIPDMEfGBxafrhKG96w" name="Message15SendEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_Zycn0PDMEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Zyg5QPDMEfGBxafrhKG96w" name="Message15ReceiveEvent" covered="_riIZ0PDFEfGBxafrhKG96w" message="_Zycn0PDMEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_3dPSMPDLEfGBxafrhKG96w" name="ActionExecutionSpecification14Finish" covered="_riIZ0PDFEfGBxafrhKG96w" execution="_3dLAwPDLEfGBxafrhKG96w"/>
+          <guard xmi:type="uml:InteractionConstraint" xmi:id="_JmYOYfC3EfGBxafrhKG96w" name="pickup parcel" visibility="public"/>
+        </operand>
+      </fragment>
+      <fragment xmi:type="uml:CombinedFragment" xmi:id="_tImkMPDMEfGBxafrhKG96w" name="CombinedFragment16" covered="_nukOMO_sEfGomvU6wHzRFg" interactionOperator="alt">
+        <operand xmi:type="uml:InteractionOperand" xmi:id="_tIoZYPDMEfGBxafrhKG96w" name="InteractionOperand0">
+          <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_deEdoPDPEfGBxafrhKG96w" name="ActionExecutionSpecification24Start" covered="_h7FUAO_pEfGomvU6wHzRFg" execution="_dd-XAPDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_dd-XAPDPEfGBxafrhKG96w" name="ActionExecutionSpecification24" covered="_h7FUAO_pEfGomvU6wHzRFg" finish="_Hrqr0PDQEfGBxafrhKG96w" start="_deEdoPDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_LsJJkPDOEfGBxafrhKG96w" name="Message21SendEvent" covered="_h7FUAO_pEfGomvU6wHzRFg" message="_LsGGQPDOEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_LsKXsPDOEfGBxafrhKG96w" name="Message21ReceiveEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_LsGGQPDOEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7QcWsPDOEfGBxafrhKG96w" name="Message21SendEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_7QXeMPDOEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7Qdk0PDOEfGBxafrhKG96w" name="Message21ReceiveEvent" covered="_AFZ2MO_tEfGomvU6wHzRFg" message="_7QXeMPDOEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_CyTloPDPEfGBxafrhKG96w" name="ActionExecutionSpecification23Start" covered="_nukOMO_sEfGomvU6wHzRFg" execution="_CyOGEPDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_CyOGEPDPEfGBxafrhKG96w" name="ActionExecutionSpecification23" covered="_nukOMO_sEfGomvU6wHzRFg" finish="_CyWB4PDPEfGBxafrhKG96w" start="_CyTloPDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_-61k0PDOEfGBxafrhKG96w" name="Message22SendEvent" covered="_AFZ2MO_tEfGomvU6wHzRFg" message="_-6wFQPDOEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_-64BEPDOEfGBxafrhKG96w" name="Message22ReceiveEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_-6wFQPDOEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EnNRwPDPEfGBxafrhKG96w" name="Message23SendEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_EnHLIPDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EnPG8PDPEfGBxafrhKG96w" name="Message23ReceiveEvent" covered="_nukOMO_sEfGomvU6wHzRFg" message="_EnHLIPDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iImTEPDPEfGBxafrhKG96w" name="Message24SendEvent" covered="_nukOMO_sEfGomvU6wHzRFg" message="_iIj20PDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iIoIQPDPEfGBxafrhKG96w" name="Message24ReceiveEvent" covered="_h7FUAO_pEfGomvU6wHzRFg" message="_iIj20PDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_CyWB4PDPEfGBxafrhKG96w" name="ActionExecutionSpecification23Finish" covered="_nukOMO_sEfGomvU6wHzRFg" execution="_CyOGEPDPEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_L8RlYPDQEfGBxafrhKG96w" name="Message25SendEvent" covered="_h7FUAO_pEfGomvU6wHzRFg" message="_L8KQoPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_QT8wQPDQEfGBxafrhKG96w" name="Message26SendEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_QT1bgPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_L8UBoPDQEfGBxafrhKG96w" name="Message25ReceiveEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_L8KQoPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_QT_MgPDQEfGBxafrhKG96w" name="Message26ReceiveEvent" covered="_AFZ2MO_tEfGomvU6wHzRFg" message="_QT1bgPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XJ4tUPDQEfGBxafrhKG96w" name="Message27SendEvent" covered="_AFZ2MO_tEfGomvU6wHzRFg" message="_XJxYkPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XJ9l0PDQEfGBxafrhKG96w" name="Message27ReceiveEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_XJxYkPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ehU08PDQEfGBxafrhKG96w" name="Message28SendEvent" covered="_6Ao3YO_sEfGomvU6wHzRFg" message="_ehM5IPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ehZtcPDQEfGBxafrhKG96w" name="Message28ReceiveEvent" covered="_h7FUAO_pEfGomvU6wHzRFg" message="_ehM5IPDQEfGBxafrhKG96w"/>
+          <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_Hrqr0PDQEfGBxafrhKG96w" name="ActionExecutionSpecification24Finish" covered="_h7FUAO_pEfGomvU6wHzRFg" execution="_dd-XAPDPEfGBxafrhKG96w"/>
+          <guard xmi:type="uml:InteractionConstraint" xmi:id="_tIoZYfDMEfGBxafrhKG96w" name="Pickup Parcel"/>
+        </operand>
+      </fragment>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_VEEXsPDNEfGBxafrhKG96w" name="Message17ReceiveEvent" covered="_h7FUAO_pEfGomvU6wHzRFg" message="_VECigPDNEfGBxafrhKG96w"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_HrYX8PDQEfGBxafrhKG96w" name="BehaviorExecutionSpecification12Finish" covered="_6Ao3YO_sEfGomvU6wHzRFg" execution="_Oo9AUPDLEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_D6MSMPC4EfGBxafrhKG96w" name="Test" messageSort="asynchCall" receiveEvent="_D6U1EPC4EfGBxafrhKG96w" signature="_s7-wEO-xEfGomvU6wHzRFg"/>
+      <message xmi:type="uml:Message" xmi:id="_Br_aoPDLEfGBxafrhKG96w" name="Add parcel to the databse" messageSort="asynchCall" receiveEvent="_BsBP0PDLEfGBxafrhKG96w" sendEvent="_BsAowPDLEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_ilKQEPDLEfGBxafrhKG96w" name="service response" messageSort="reply" receiveEvent="_ilOhgPDLEfGBxafrhKG96w" sendEvent="_ilNTYPDLEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_7Ti1YPDLEfGBxafrhKG96w" name="Request addition to parcel database" messageSort="asynchCall" receiveEvent="_7TmfwPDLEfGBxafrhKG96w" sendEvent="_7Tl4sPDLEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_Zycn0PDMEfGBxafrhKG96w" name="service reponse" messageSort="reply" receiveEvent="_Zyg5QPDMEfGBxafrhKG96w" sendEvent="_ZyfrIPDMEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_VECigPDNEfGBxafrhKG96w" name="" messageSort="asynchCall" receiveEvent="_VEEXsPDNEfGBxafrhKG96w" signature="_8aTzsPDMEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_LsGGQPDOEfGBxafrhKG96w" name="Request Package" messageSort="asynchCall" receiveEvent="_LsKXsPDOEfGBxafrhKG96w" sendEvent="_LsJJkPDOEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_7QXeMPDOEfGBxafrhKG96w" name="Get parcel" messageSort="asynchCall" receiveEvent="_7Qdk0PDOEfGBxafrhKG96w" sendEvent="_7QcWsPDOEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_-6wFQPDOEfGBxafrhKG96w" name="Return Parcel information" messageSort="reply" receiveEvent="_-64BEPDOEfGBxafrhKG96w" sendEvent="_-61k0PDOEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_EnHLIPDPEfGBxafrhKG96w" name="generateQRCode()" messageSort="reply" receiveEvent="_EnPG8PDPEfGBxafrhKG96w" sendEvent="_EnNRwPDPEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_iIj20PDPEfGBxafrhKG96w" name="Send push notfication" messageSort="reply" receiveEvent="_iIoIQPDPEfGBxafrhKG96w" sendEvent="_iImTEPDPEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_L8KQoPDQEfGBxafrhKG96w" name="Delete parcel" messageSort="asynchCall" receiveEvent="_L8UBoPDQEfGBxafrhKG96w" sendEvent="_L8RlYPDQEfGBxafrhKG96w" signature="_xWYM4O-zEfGomvU6wHzRFg"/>
+      <message xmi:type="uml:Message" xmi:id="_QT1bgPDQEfGBxafrhKG96w" name="Message26" messageSort="asynchCall" receiveEvent="_QT_MgPDQEfGBxafrhKG96w" sendEvent="_QT8wQPDQEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_XJxYkPDQEfGBxafrhKG96w" name="service response (success)" messageSort="reply" receiveEvent="_XJ9l0PDQEfGBxafrhKG96w" sendEvent="_XJ4tUPDQEfGBxafrhKG96w"/>
+      <message xmi:type="uml:Message" xmi:id="_ehM5IPDQEfGBxafrhKG96w" name="service response (success)" messageSort="reply" receiveEvent="_ehZtcPDQEfGBxafrhKG96w" sendEvent="_ehU08PDQEfGBxafrhKG96w"/>
     </packagedElement>
     <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_-8lW0OdCEfGruP9K3kFo-w">
       <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_-8poQOdCEfGruP9K3kFo-w" source="http://www.eclipse.org/uml2/2.0.0/UML">
